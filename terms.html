@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MZF Document Viewer — Terms of Use</title>
+  <style>
+    :root {
+      --bg: #0f1115;
+      --card: #181b22;
+      --text: #eef1f5;
+      --muted: #a6b0bf;
+      --accent: #1f5fbf;
+      --border: #2a2f3a;
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 24px 16px;
+    }
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px;
+    }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 14px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 18px;
+      margin-bottom: 24px;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(31, 95, 191, 0.15);
+      color: #7fb0ff;
+      border: 1px solid rgba(31, 95, 191, 0.35);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .lang-switch {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .lang-switch button {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 6px 10px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .lang-switch button.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+    h1 { margin: 8px 0 4px; font-size: 25px; }
+    h2 { margin-top: 22px; font-size: 18px; color: #7fb0ff; }
+    p { color: var(--muted); }
+    .footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 14px;
+      color: var(--muted);
+    }
+    a { color: #ff7b7b; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <div>
+        <span class="badge">MZF Document Viewer • MZF Digital</span>
+        <h1 id="page-title">Terms of Use</h1>
+      </div>
+      <div class="lang-switch">
+        <button data-lang="tr" onclick="setLang('tr')">TR</button>
+        <button data-lang="en" onclick="setLang('en')">EN</button>
+        <button data-lang="es" onclick="setLang('es')">ES</button>
+        <button data-lang="pt" onclick="setLang('pt')">PT</button>
+        <button data-lang="de" onclick="setLang('de')">DE</button>
+        <button data-lang="fr" onclick="setLang('fr')">FR</button>
+        <button data-lang="ar" onclick="setLang('ar')">AR</button>
+        <button data-lang="hi" onclick="setLang('hi')">HI</button>
+      </div>
+    </div>
+
+    <div id="terms-body">
+          <p><strong>Last Updated:</strong> December 22, 2026</p>
+          <h2>1. Scope</h2>
+          <p>By using MZF Document Viewer, you agree to these terms. The app is provided for viewing and editing text documents, spreadsheets and presentations.</p>
+          <h2>2. Your Documents and Liability</h2>
+          <p>The app is provided "as is". Complex formatting, charts and formulas may look different from the original program, and text or tables read from pictures may contain errors. Backing up important files before editing and checking the result are your responsibility.</p>
+          <h2>3. Ads and Purchases</h2>
+          <p>The free version shows ads. "Remove Ads" is a one-time purchase that can be restored with the same Google account. Payments and refunds follow Google Play rules.</p>
+          <h2>4. Trademarks</h2>
+          <p>This app is not affiliated with or endorsed by Microsoft. Word, Excel and PowerPoint are trademarks of the Microsoft group of companies.</p>
+          <h2>5. Contact</h2>
+          <p>Support: <a href="mailto:muzafferozdemir96@gmail.com">muzafferozdemir96@gmail.com</a></p>
+    </div>
+
+    <div class="footer">
+      © 2026 MZF Digital — <a id="privacy-link" href="./privacy-policy.html">Gizlilik Politikası</a>
+    </div>
+  </div>
+
+  <script>
+    const translations = {
+      tr: {
+        dir: "ltr",
+        title: "Kullanım Koşulları",
+        privacy: "Gizlilik Politikası",
+        html: `
+          <p><strong>Son Güncelleme:</strong> 22 Aralık 2026</p>
+          <h2>1. Kapsam</h2>
+          <p>MZF Document Viewer uygulamasını kullanarak bu koşulları kabul etmiş olursunuz. Uygulama; metin belgelerini, tabloları ve sunumları görüntülemek ve düzenlemek için sunulur.</p>
+          <h2>2. Belgeleriniz ve Sorumluluk</h2>
+          <p>Uygulama "olduğu gibi" sunulur. Karmaşık biçimlendirme, grafikler ve formüller özgün programdakinden farklı görünebilir; resimden okunan yazı ve tablolarda hata olabilir. Önemli dosyaları düzenlemeden önce yedeklemek ve sonucu kontrol etmek sizin sorumluluğunuzdadır.</p>
+          <h2>3. Reklam ve Satın Alma</h2>
+          <p>Ücretsiz sürümde reklam gösterilir. "Reklamları Kaldır" tek seferlik bir satın alımdır ve aynı Google hesabıyla geri yüklenebilir. Ödeme ve iadeler Google Play kurallarına tabidir.</p>
+          <h2>4. Ticari Markalar</h2>
+          <p>Bu uygulama Microsoft ile bağlantılı değildir ve Microsoft tarafından onaylanmamıştır. Word, Excel ve PowerPoint, Microsoft şirketler grubunun ticari markalarıdır.</p>
+          <h2>5. İletişim</h2>
+          <p>Destek için: <a href="mailto:muzafferozdemir96@gmail.com">muzafferozdemir96@gmail.com</a></p>
+        `
+      },
+      en: {
+        dir: "ltr",
+        title: "Terms of Use",
+        privacy: "Privacy Policy",
+        html: `
+          <p><strong>Last Updated:</strong> December 22, 2026</p>
+          <h2>1. Scope</h2>
+          <p>By using MZF Document Viewer, you agree to these terms. The app is provided for viewing and editing text documents, spreadsheets and presentations.</p>
+          <h2>2. Your Documents and Liability</h2>
+          <p>The app is provided "as is". Complex formatting, charts and formulas may look different from the original program, and text or tables read from pictures may contain errors. Backing up important files before editing and checking the result are your responsibility.</p>
+          <h2>3. Ads and Purchases</h2>
+          <p>The free version shows ads. "Remove Ads" is a one-time purchase that can be restored with the same Google account. Payments and refunds follow Google Play rules.</p>
+          <h2>4. Trademarks</h2>
+          <p>This app is not affiliated with or endorsed by Microsoft. Word, Excel and PowerPoint are trademarks of the Microsoft group of companies.</p>
+          <h2>5. Contact</h2>
+          <p>Support: <a href="mailto:muzafferozdemir96@gmail.com">muzafferozdemir96@gmail.com</a></p>
+        `
+      },
+      es: {
+        dir: "ltr",
+        title: "Términos de Uso",
+        privacy: "Política de Privacidad",
+        html: `
+          <p><strong>Última actualización:</strong> 22 de diciembre de 2026</p>
+          <h2>1. Alcance</h2>
+          <p>Al utilizar MZF Document Viewer, aceptas estos términos. La aplicación se ofrece para ver y editar documentos de texto, hojas de cálculo y presentaciones.</p>
+          <h2>2. Tus documentos y responsabilidad</h2>
+          <p>La aplicación se proporciona "tal cual". El formato complejo, los gráficos y las fórmulas pueden verse distintos que en el programa original, y el texto o las tablas leídos de imágenes pueden contener errores. Hacer una copia de los archivos importantes antes de editarlos y comprobar el resultado es responsabilidad tuya.</p>
+          <h2>3. Anuncios y compras</h2>
+          <p>La versión gratuita muestra anuncios. "Quitar anuncios" es una compra única que puede restaurarse con la misma cuenta de Google. Los pagos y reembolsos siguen las normas de Google Play.</p>
+          <h2>4. Marcas comerciales</h2>
+          <p>Esta aplicación no está afiliada a Microsoft ni cuenta con su aprobación. Word, Excel y PowerPoint son marcas comerciales del grupo de empresas Microsoft.</p>
+          <h2>5. Contacto</h2>
+          <p>Soporte: <a href="mailto:muzafferozdemir96@gmail.com">muzafferozdemir96@gmail.com</a></p>
+        `
+      },
+      pt: {
+        dir: "ltr",
+        title: "Termos de Uso",
+        privacy: "Política de Privacidade",
+        html: `
+          <p><strong>Última atualização:</strong> 22 de dezembro de 2026</p>
+          <h2>1. Escopo</h2>
+          <p>Ao usar o MZF Document Viewer, você concorda com estes termos. O aplicativo é oferecido para visualizar e editar documentos de texto, planilhas e apresentações.</p>
+          <h2>2. Seus documentos e responsabilidade</h2>
+          <p>O aplicativo é fornecido "como está". Formatação complexa, gráficos e fórmulas podem aparecer de forma diferente do programa original, e textos ou tabelas lidos de imagens podem conter erros. Fazer backup de arquivos importantes antes de editar e conferir o resultado é sua responsabilidade.</p>
+          <h2>3. Anúncios e compras</h2>
+          <p>A versão gratuita exibe anúncios. "Remover anúncios" é uma compra única que pode ser restaurada com a mesma conta do Google. Pagamentos e reembolsos seguem as regras do Google Play.</p>
+          <h2>4. Marcas registradas</h2>
+          <p>Este aplicativo não é afiliado à Microsoft nem endossado por ela. Word, Excel e PowerPoint são marcas registradas do grupo de empresas Microsoft.</p>
+          <h2>5. Contato</h2>
+          <p>Suporte: <a href="mailto:muzafferozdemir96@gmail.com">muzafferozdemir96@gmail.com</a></p>
+        `
+      },
+      de: {
+        dir: "ltr",
+        title: "Nutzungsbedingungen",
+        privacy: "Datenschutzerklärung",
+        html: `
+          <p><strong>Zuletzt aktualisiert:</strong> 22. Dezember 2026</p>
+          <h2>1. Geltungsbereich</h2>
+          <p>Durch die Nutzung von MZF Document Viewer stimmen Sie diesen Bedingungen zu. Die App dient zum Anzeigen und Bearbeiten von Textdokumenten, Tabellen und Präsentationen.</p>
+          <h2>2. Ihre Dokumente und Haftung</h2>
+          <p>Die App wird „wie besehen“ bereitgestellt. Komplexe Formatierungen, Diagramme und Formeln können anders aussehen als im Originalprogramm; aus Bildern gelesene Texte und Tabellen können Fehler enthalten. Wichtige Dateien vor dem Bearbeiten zu sichern und das Ergebnis zu prüfen, liegt in Ihrer Verantwortung.</p>
+          <h2>3. Werbung und Käufe</h2>
+          <p>Die kostenlose Version zeigt Werbung. „Werbung entfernen“ ist ein einmaliger Kauf, der mit demselben Google-Konto wiederhergestellt werden kann. Für Zahlungen und Erstattungen gelten die Regeln von Google Play.</p>
+          <h2>4. Marken</h2>
+          <p>Diese App steht in keiner Verbindung zu Microsoft und wird nicht von Microsoft unterstützt. Word, Excel und PowerPoint sind Marken der Microsoft-Unternehmensgruppe.</p>
+          <h2>5. Kontakt</h2>
+          <p>Support: <a href="mailto:muzafferozdemir96@gmail.com">muzafferozdemir96@gmail.com</a></p>
+        `
+      },
+      fr: {
+        dir: "ltr",
+        title: "Conditions d'Utilisation",
+        privacy: "Politique de Confidentialité",
+        html: `
+          <p><strong>Dernière mise à jour :</strong> 22 décembre 2026</p>
+          <h2>1. Objet</h2>
+          <p>En utilisant MZF Document Viewer, vous acceptez ces conditions. L'application est fournie pour consulter et modifier des documents texte, des feuilles de calcul et des présentations.</p>
+          <h2>2. Vos documents et responsabilité</h2>
+          <p>L'application est fournie « en l'état ». Les mises en forme complexes, les graphiques et les formules peuvent s'afficher différemment du programme d'origine, et les textes ou tableaux lus dans des images peuvent contenir des erreurs. Il vous appartient de sauvegarder les fichiers importants avant de les modifier et de vérifier le résultat.</p>
+          <h2>3. Publicités et achats</h2>
+          <p>La version gratuite affiche des publicités. « Supprimer les publicités » est un achat unique qui peut être restauré avec le même compte Google. Les paiements et remboursements suivent les règles de Google Play.</p>
+          <h2>4. Marques</h2>
+          <p>Cette application n'est ni affiliée à Microsoft ni approuvée par Microsoft. Word, Excel et PowerPoint sont des marques du groupe Microsoft.</p>
+          <h2>5. Contact</h2>
+          <p>Support : <a href="mailto:muzafferozdemir96@gmail.com">muzafferozdemir96@gmail.com</a></p>
+        `
+      },
+      ar: {
+        dir: "rtl",
+        title: "شروط الاستخدام",
+        privacy: "سياسة الخصوصية",
+        html: `
+          <p><strong>آخر تحديث:</strong> 22 ديسمبر 2026</p>
+          <h2>1. النطاق</h2>
+          <p>باستخدامك MZF Document Viewer فإنك توافق على هذه الشروط. يُقدَّم التطبيق لعرض المستندات النصية وجداول البيانات والعروض التقديمية وتحريرها.</p>
+          <h2>2. مستنداتك والمسؤولية</h2>
+          <p>يُقدَّم التطبيق "كما هو". قد يظهر التنسيق المعقد والمخططات والصيغ بشكل مختلف عن البرنامج الأصلي، وقد تحتوي النصوص أو الجداول المقروءة من الصور على أخطاء. تقع عليك مسؤولية الاحتفاظ بنسخة احتياطية من الملفات المهمة قبل تحريرها ومراجعة النتيجة.</p>
+          <h2>3. الإعلانات والمشتريات</h2>
+          <p>تعرض النسخة المجانية إعلانات. "إزالة الإعلانات" عملية شراء لمرة واحدة يمكن استعادتها بحساب Google نفسه. تخضع المدفوعات والمبالغ المستردة لقواعد Google Play.</p>
+          <h2>4. العلامات التجارية</h2>
+          <p>هذا التطبيق غير تابع لشركة Microsoft وغير معتمد منها. Word وExcel وPowerPoint علامات تجارية لمجموعة شركات Microsoft.</p>
+          <h2>5. التواصل</h2>
+          <p>الدعم: <a href="mailto:muzafferozdemir96@gmail.com">muzafferozdemir96@gmail.com</a></p>
+        `
+      },
+      hi: {
+        dir: "ltr",
+        title: "उपयोग की शर्तें",
+        privacy: "गोपनीयता नीति",
+        html: `
+          <p><strong>अंतिम अपडेट:</strong> 22 दिसंबर 2026</p>
+          <h2>1. दायरा</h2>
+          <p>MZF Document Viewer का उपयोग करके आप इन शर्तों से सहमत होते हैं। यह ऐप टेक्स्ट दस्तावेज़, स्प्रेडशीट और प्रस्तुतियाँ देखने और संपादित करने के लिए है।</p>
+          <h2>2. आपके दस्तावेज़ और ज़िम्मेदारी</h2>
+          <p>ऐप "जैसा है" के आधार पर दिया जाता है। जटिल फ़ॉर्मेटिंग, चार्ट और फ़ॉर्मूले मूल प्रोग्राम से अलग दिख सकते हैं, और चित्रों से पढ़े गए टेक्स्ट या तालिकाओं में त्रुटियाँ हो सकती हैं। महत्वपूर्ण फ़ाइलों का संपादन से पहले बैकअप लेना और परिणाम जाँचना आपकी ज़िम्मेदारी है।</p>
+          <h2>3. विज्ञापन और खरीदारी</h2>
+          <p>निःशुल्क संस्करण में विज्ञापन दिखते हैं। "विज्ञापन हटाएँ" एक बार की खरीदारी है जिसे उसी Google खाते से पुनर्स्थापित किया जा सकता है। भुगतान और रिफ़ंड पर Google Play के नियम लागू होते हैं।</p>
+          <h2>4. ट्रेडमार्क</h2>
+          <p>यह ऐप Microsoft से संबद्ध या उसके द्वारा समर्थित नहीं है। Word, Excel और PowerPoint, Microsoft कंपनी समूह के ट्रेडमार्क हैं।</p>
+          <h2>5. संपर्क</h2>
+          <p>सहायता: <a href="mailto:muzafferozdemir96@gmail.com">muzafferozdemir96@gmail.com</a></p>
+        `
+      }
+    };
+
+    function setLang(lang) {
+      const item = translations[lang] || translations.en;
+      document.documentElement.lang = lang;
+      document.body.dir = item.dir;
+      document.getElementById("page-title").textContent = item.title;
+      document.getElementById("terms-body").innerHTML = item.html;
+      const privacyLink = document.getElementById("privacy-link");
+      privacyLink.textContent = item.privacy;
+      privacyLink.href = `./privacy-policy.html?lang=${lang}`;
+      document.querySelectorAll(".lang-switch button").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.lang === lang);
+      });
+    }
+
+    const urlLang = new URLSearchParams(window.location.search).get("lang");
+    setLang(translations[urlLang] ? urlLang : "en");
+  </script>
+</body>
+</html>

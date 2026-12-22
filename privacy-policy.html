@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MZF Document Viewer — Privacy Policy</title>
+  <style>
+    :root {
+      --bg: #0f1115;
+      --card: #181b22;
+      --text: #eef1f5;
+      --muted: #a6b0bf;
+      --accent: #1f5fbf;
+      --border: #2a2f3a;
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 24px 16px;
+    }
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px;
+    }
+    .topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 14px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 18px;
+      margin-bottom: 24px;
+    }
+    .badge {
+      display: inline-block;
+      background: rgba(31, 95, 191, 0.15);
+      color: #7fb0ff;
+      border: 1px solid rgba(31, 95, 191, 0.35);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .lang-switch {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .lang-switch button {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 6px 10px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .lang-switch button.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+    h1 { margin: 8px 0 4px; font-size: 25px; }
+    h2 { margin-top: 22px; font-size: 18px; color: #7fb0ff; }
+    p { color: var(--muted); }
+    .footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 14px;
+      color: var(--muted);
+    }
+    a { color: #ff7b7b; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <div>
+        <span class="badge">MZF Document Viewer • MZF Digital</span>
+        <h1 id="page-title">Privacy Policy</h1>
+      </div>
+      <div class="lang-switch">
+        <button data-lang="tr" onclick="setLang('tr')">TR</button>
+        <button data-lang="en" onclick="setLang('en')">EN</button>
+        <button data-lang="es" onclick="setLang('es')">ES</button>
+        <button data-lang="pt" onclick="setLang('pt')">PT</button>
+        <button data-lang="de" onclick="setLang('de')">DE</button>
+        <button data-lang="fr" onclick="setLang('fr')">FR</button>
+        <button data-lang="ar" onclick="setLang('ar')">AR</button>
+        <button data-lang="hi" onclick="setLang('hi')">HI</button>
+      </div>
+    </div>
+
+    <div id="policy-body">
+          <p><strong>Last Updated:</strong> December 22, 2026</p>
+          <p><strong>MZF Document Viewer</strong> is an app developed by <strong>MZF Digital</strong> that opens and edits documents on your device.</p>
+          <h2>1. Your Documents and Local Data</h2>
+          <p>Your documents are opened and edited only on your device; they are never uploaded to any server of the developer. The recent files list and your settings are stored on your device; if Android backup is on, they may be backed up to your own Google account. You can delete them by uninstalling the app or clearing its data.</p>
+          <h2>2. File Access Permission</h2>
+          <p>If you allow it, the app accesses files to list the documents on your device and to save your changes to the original file. You can also open documents with the file picker without this permission. You can turn the permission off at any time in your device settings.</p>
+          <h2>3. Reading Text and Tables from Pictures</h2>
+          <p>Pictures you choose or take are processed on your device with Google ML Kit. Google Play services may download the required model and may send diagnostic and usage data to Google; your pictures are not sent to the developer.</p>
+          <h2>4. Ads and Purchases</h2>
+          <p>The free version shows ads by <strong>Google AdMob</strong>. Google may process data such as the advertising ID, IP address and device information for ad delivery, measurement and abuse prevention. Where required, you are asked for consent first. Details: <a href="https://policies.google.com/privacy">Google Privacy</a>. The ad removal purchase is handled by <strong>Google Play Billing</strong>; the app never sees your payment details.</p>
+          <h2>5. Contact</h2>
+          <p>For inquiries: <a href="mailto:muzafferozdemir96@gmail.com">muzafferozdemir96@gmail.com</a></p>
+    </div>
+
+    <div class="footer">
+      © 2026 MZF Digital — <a id="terms-link" href="./terms.html">Kullanım Koşulları / Terms of Use</a>
+    </div>
+  </div>
+
+  <script>
+    const translations = {
+      tr: {
+        dir: "ltr",
+        title: "Gizlilik Politikası",
+        terms: "Kullanım Koşulları",
+        html: `
+          <p><strong>Son Güncelleme:</strong> 22 Aralık 2026</p>
+          <p><strong>MZF Document Viewer</strong>, <strong>MZF Digital</strong> tarafından geliştirilen, belgeleri cihazınızda açan ve düzenleyen bir uygulamadır.</p>
+          <h2>1. Belgeleriniz ve Yerel Veriler</h2>
+          <p>Belgeleriniz yalnızca cihazınızda açılır ve düzenlenir; geliştiriciye ait hiçbir sunucuya yüklenmez. Son açılan dosyalar listesi ve ayarlarınız cihazınızda saklanır; Android yedeklemesi açıksa kendi Google hesabınıza yedeklenebilir. Uygulamayı kaldırarak veya verilerini temizleyerek bunları silebilirsiniz.</p>
+          <h2>2. Dosya Erişimi İzni</h2>
+          <p>İzin verirseniz uygulama, cihazınızdaki belgeleri listelemek ve değişikliklerinizi özgün dosyaya kaydetmek için dosyalara erişir. İzin vermeden de dosya seçiciyle belge açabilirsiniz. İzni istediğiniz zaman cihaz ayarlarından kapatabilirsiniz.</p>
+          <h2>3. Resimden Yazı ve Tablo Okuma</h2>
+          <p>Seçtiğiniz veya çektiğiniz resimler Google ML Kit ile cihazınızda işlenir. Google Play hizmetleri gerekli modeli indirebilir ve Google'a tanılama ve kullanım verileri gönderebilir; resimleriniz geliştiriciye gönderilmez.</p>
+          <h2>4. Reklamlar ve Satın Alma</h2>
+          <p>Ücretsiz sürümde <strong>Google AdMob</strong> reklamları gösterilir. Google; reklam sunumu, ölçümü ve kötüye kullanımı önleme amacıyla reklam kimliği, IP adresi ve cihaz bilgileri gibi verileri işleyebilir. Gerekli bölgelerde önce onayınız istenir. Ayrıntılar: <a href="https://policies.google.com/privacy">Google Privacy</a>. Reklam kaldırma satın alımı <strong>Google Play Billing</strong> ile yapılır; ödeme bilgilerinizi uygulama görmez.</p>
+          <h2>5. İletişim</h2>
+          <p>Sorularınız için: <a href="mailto:muzafferozdemir96@gmail.com">muzafferozdemir96@gmail.com</a></p>
+        `
+      },
+      en: {
+        dir: "ltr",
+        title: "Privacy Policy",
+        terms: "Terms of Use",
+        html: `
+          <p><strong>Last Updated:</strong> December 22, 2026</p>
+          <p><strong>MZF Document Viewer</strong> is an app developed by <strong>MZF Digital</strong> that opens and edits documents on your device.</p>
+          <h2>1. Your Documents and Local Data</h2>
+          <p>Your documents are opened and edited only on your device; they are never uploaded to any server of the developer. The recent files list and your settings are stored on your device; if Android backup is on, they may be backed up to your own Google account. You can delete them by uninstalling the app or clearing its data.</p>
+          <h2>2. File Access Permission</h2>
+          <p>If you allow it, the app accesses files to list the documents on your device and to save your changes to the original file. You can also open documents with the file picker without this permission. You can turn the permission off at any time in your device settings.</p>
+          <h2>3. Reading Text and Tables from Pictures</h2>
+          <p>Pictures you choose or take are processed on your device with Google ML Kit. Google Play services may download the required model and may send diagnostic and usage data to Google; your pictures are not sent to the developer.</p>
+          <h2>4. Ads and Purchases</h2>
+          <p>The free version shows ads by <strong>Google AdMob</strong>. Google may process data such as the advertising ID, IP address and device information for ad delivery, measurement and abuse prevention. Where required, you are asked for consent first. Details: <a href="https://policies.google.com/privacy">Google Privacy</a>. The ad removal purchase is handled by <strong>Google Play Billing</strong>; the app never sees your payment details.</p>
+          <h2>5. Contact</h2>
+          <p>For inquiries: <a href="mailto:muzafferozdemir96@gmail.com">muzafferozdemir96@gmail.com</a></p>
+        `
+      },
+      es: {
+        dir: "ltr",
+        title: "Política de Privacidad",
+        terms: "Términos de Uso",
+        html: `
+          <p><strong>Última actualización:</strong> 22 de diciembre de 2026</p>
+          <p><strong>MZF Document Viewer</strong> es una aplicación desarrollada por <strong>MZF Digital</strong> que abre y edita documentos en tu dispositivo.</p>
+          <h2>1. Tus documentos y datos locales</h2>
+          <p>Tus documentos se abren y editan solo en tu dispositivo; nunca se suben a servidores del desarrollador. La lista de archivos recientes y tus ajustes se guardan en tu dispositivo; si la copia de seguridad de Android está activada, pueden guardarse en tu propia cuenta de Google. Puedes eliminarlos desinstalando la aplicación o borrando sus datos.</p>
+          <h2>2. Permiso de acceso a archivos</h2>
+          <p>Si lo permites, la aplicación accede a los archivos para mostrar los documentos de tu dispositivo y guardar tus cambios en el archivo original. También puedes abrir documentos con el selector de archivos sin este permiso. Puedes desactivarlo en cualquier momento en los ajustes del dispositivo.</p>
+          <h2>3. Lectura de texto y tablas en imágenes</h2>
+          <p>Las imágenes que eliges o tomas se procesan en tu dispositivo con Google ML Kit. Los servicios de Google Play pueden descargar el modelo necesario y enviar datos de diagnóstico y uso a Google; tus imágenes no se envían al desarrollador.</p>
+          <h2>4. Anuncios y compras</h2>
+          <p>La versión gratuita muestra anuncios de <strong>Google AdMob</strong>. Google puede tratar datos como el ID de publicidad, la dirección IP e información del dispositivo para mostrar y medir anuncios y prevenir abusos. Donde sea necesario, se te pide antes tu consentimiento. Detalles: <a href="https://policies.google.com/privacy">Google Privacy</a>. La compra para quitar los anuncios se gestiona mediante <strong>Google Play Billing</strong>; la aplicación nunca ve tus datos de pago.</p>
+          <h2>5. Contacto</h2>
+          <p>Contacto: <a href="mailto:muzafferozdemir96@gmail.com">muzafferozdemir96@gmail.com</a></p>
+        `
+      },
+      pt: {
+        dir: "ltr",
+        title: "Política de Privacidade",
+        terms: "Termos de Uso",
+        html: `
+          <p><strong>Última atualização:</strong> 22 de dezembro de 2026</p>
+          <p><strong>MZF Document Viewer</strong> é um aplicativo desenvolvido pela <strong>MZF Digital</strong> que abre e edita documentos no seu dispositivo.</p>
+          <h2>1. Seus documentos e dados locais</h2>
+          <p>Seus documentos são abertos e editados somente no seu dispositivo; nunca são enviados a servidores do desenvolvedor. A lista de arquivos recentes e suas configurações ficam no dispositivo; se o backup do Android estiver ativado, podem ser salvas na sua própria conta do Google. Você pode excluí-las desinstalando o aplicativo ou limpando os dados dele.</p>
+          <h2>2. Permissão de acesso a arquivos</h2>
+          <p>Se você permitir, o aplicativo acessa os arquivos para listar os documentos do dispositivo e salvar suas alterações no arquivo original. Também é possível abrir documentos pelo seletor de arquivos sem essa permissão. Você pode desativá-la a qualquer momento nas configurações do dispositivo.</p>
+          <h2>3. Leitura de texto e tabelas em imagens</h2>
+          <p>As imagens que você escolhe ou captura são processadas no seu dispositivo com o Google ML Kit. O Google Play Services pode baixar o modelo necessário e enviar dados de diagnóstico e uso ao Google; suas imagens não são enviadas ao desenvolvedor.</p>
+          <h2>4. Anúncios e compras</h2>
+          <p>A versão gratuita exibe anúncios do <strong>Google AdMob</strong>. O Google pode tratar dados como o ID de publicidade, o endereço IP e informações do dispositivo para exibir e medir anúncios e prevenir abusos. Onde for exigido, seu consentimento é solicitado antes. Detalhes: <a href="https://policies.google.com/privacy">Google Privacy</a>. A compra para remover anúncios é processada pelo <strong>Google Play Billing</strong>; o aplicativo nunca vê seus dados de pagamento.</p>
+          <h2>5. Contato</h2>
+          <p>Contato: <a href="mailto:muzafferozdemir96@gmail.com">muzafferozdemir96@gmail.com</a></p>
+        `
+      },
+      de: {
+        dir: "ltr",
+        title: "Datenschutzerklärung",
+        terms: "Nutzungsbedingungen",
+        html: `
+          <p><strong>Zuletzt aktualisiert:</strong> 22. Dezember 2026</p>
+          <p><strong>MZF Document Viewer</strong> ist eine von <strong>MZF Digital</strong> entwickelte App, die Dokumente auf Ihrem Gerät öffnet und bearbeitet.</p>
+          <h2>1. Ihre Dokumente und lokale Daten</h2>
+          <p>Ihre Dokumente werden nur auf Ihrem Gerät geöffnet und bearbeitet und nie auf Server des Entwicklers hochgeladen. Die Liste der zuletzt geöffneten Dateien und Ihre Einstellungen werden auf Ihrem Gerät gespeichert; bei aktivierter Android-Sicherung können sie in Ihrem eigenen Google-Konto gesichert werden. Sie löschen sie, indem Sie die App deinstallieren oder ihre Daten löschen.</p>
+          <h2>2. Berechtigung für den Dateizugriff</h2>
+          <p>Wenn Sie es erlauben, greift die App auf Dateien zu, um die Dokumente auf Ihrem Gerät aufzulisten und Änderungen in der Originaldatei zu speichern. Über die Dateiauswahl können Sie Dokumente auch ohne diese Berechtigung öffnen. Sie können sie jederzeit in den Geräteeinstellungen deaktivieren.</p>
+          <h2>3. Text und Tabellen aus Bildern lesen</h2>
+          <p>Bilder, die Sie auswählen oder aufnehmen, werden mit Google ML Kit auf Ihrem Gerät verarbeitet. Die Google Play-Dienste können das nötige Modell herunterladen und Diagnose- und Nutzungsdaten an Google senden; Ihre Bilder werden nicht an den Entwickler gesendet.</p>
+          <h2>4. Werbung und Käufe</h2>
+          <p>Die kostenlose Version zeigt Werbung von <strong>Google AdMob</strong>. Google kann Daten wie Werbe-ID, IP-Adresse und Geräteinformationen zur Auslieferung und Messung von Werbung sowie zur Missbrauchsverhinderung verarbeiten. Wo erforderlich, werden Sie zuvor um Ihre Einwilligung gebeten. Details: <a href="https://policies.google.com/privacy">Google Privacy</a>. Der Kauf der Werbeentfernung wird über <strong>Google Play Billing</strong> abgewickelt; die App sieht Ihre Zahlungsdaten nie.</p>
+          <h2>5. Kontakt</h2>
+          <p>Kontakt: <a href="mailto:muzafferozdemir96@gmail.com">muzafferozdemir96@gmail.com</a></p>
+        `
+      },
+      fr: {
+        dir: "ltr",
+        title: "Politique de Confidentialité",
+        terms: "Conditions d'Utilisation",
+        html: `
+          <p><strong>Dernière mise à jour :</strong> 22 décembre 2026</p>
+          <p><strong>MZF Document Viewer</strong> est une application développée par <strong>MZF Digital</strong> qui ouvre et modifie des documents sur votre appareil.</p>
+          <h2>1. Vos documents et données locales</h2>
+          <p>Vos documents sont ouverts et modifiés uniquement sur votre appareil ; ils ne sont jamais envoyés vers un serveur du développeur. La liste des fichiers récents et vos réglages sont conservés sur votre appareil ; si la sauvegarde Android est activée, ils peuvent être sauvegardés dans votre propre compte Google. Vous pouvez les supprimer en désinstallant l'application ou en effaçant ses données.</p>
+          <h2>2. Autorisation d'accès aux fichiers</h2>
+          <p>Si vous l'autorisez, l'application accède aux fichiers pour afficher les documents de votre appareil et enregistrer vos modifications dans le fichier d'origine. Vous pouvez aussi ouvrir des documents avec le sélecteur de fichiers sans cette autorisation. Vous pouvez la désactiver à tout moment dans les paramètres de l'appareil.</p>
+          <h2>3. Lecture de texte et de tableaux dans les images</h2>
+          <p>Les images que vous choisissez ou prenez sont traitées sur votre appareil avec Google ML Kit. Les services Google Play peuvent télécharger le modèle nécessaire et envoyer des données de diagnostic et d'utilisation à Google ; vos images ne sont pas envoyées au développeur.</p>
+          <h2>4. Publicités et achats</h2>
+          <p>La version gratuite affiche des publicités de <strong>Google AdMob</strong>. Google peut traiter des données telles que l'identifiant publicitaire, l'adresse IP et des informations sur l'appareil pour diffuser et mesurer les publicités et prévenir les abus. Lorsque c'est requis, votre consentement est demandé au préalable. Détails : <a href="https://policies.google.com/privacy">Google Privacy</a>. L'achat de la suppression des publicités est géré par <strong>Google Play Billing</strong> ; l'application ne voit jamais vos données de paiement.</p>
+          <h2>5. Contact</h2>
+          <p>Contact : <a href="mailto:muzafferozdemir96@gmail.com">muzafferozdemir96@gmail.com</a></p>
+        `
+      },
+      ar: {
+        dir: "rtl",
+        title: "سياسة الخصوصية",
+        terms: "شروط الاستخدام",
+        html: `
+          <p><strong>آخر تحديث:</strong> 22 ديسمبر 2026</p>
+          <p><strong>MZF Document Viewer</strong> تطبيق من تطوير <strong>MZF Digital</strong> يفتح المستندات ويحررها على جهازك.</p>
+          <h2>1. مستنداتك والبيانات المحلية</h2>
+          <p>تُفتح مستنداتك وتُحرَّر على جهازك فقط، ولا تُرفع أبداً إلى أي خادم تابع للمطور. تُحفظ قائمة الملفات الأخيرة وإعداداتك على جهازك، وإذا كان النسخ الاحتياطي في Android مفعلاً فقد تُحفظ نسخة منها في حساب Google الخاص بك. يمكنك حذفها بإلغاء تثبيت التطبيق أو مسح بياناته.</p>
+          <h2>2. إذن الوصول إلى الملفات</h2>
+          <p>إذا سمحت بذلك، يصل التطبيق إلى الملفات لعرض المستندات الموجودة على جهازك وحفظ تعديلاتك في الملف الأصلي. ويمكنك أيضاً فتح المستندات عبر منتقي الملفات دون هذا الإذن. يمكنك إيقاف الإذن في أي وقت من إعدادات الجهاز.</p>
+          <h2>3. قراءة النصوص والجداول من الصور</h2>
+          <p>تُعالَج الصور التي تختارها أو تلتقطها على جهازك باستخدام Google ML Kit. قد تنزّل خدمات Google Play النموذج المطلوب وترسل بيانات تشخيص واستخدام إلى Google، ولا تُرسل صورك إلى المطور.</p>
+          <h2>4. الإعلانات والمشتريات</h2>
+          <p>تعرض النسخة المجانية إعلانات <strong>Google AdMob</strong>. قد تعالج Google بيانات مثل معرّف الإعلانات وعنوان IP ومعلومات الجهاز لعرض الإعلانات وقياسها ومنع إساءة الاستخدام. وعند الاقتضاء تُطلب موافقتك أولاً. التفاصيل: <a href="https://policies.google.com/privacy">Google Privacy</a>. تتم عملية شراء إزالة الإعلانات عبر <strong>Google Play Billing</strong>، ولا يطّلع التطبيق على بيانات الدفع الخاصة بك.</p>
+          <h2>5. التواصل</h2>
+          <p>للاستفسارات: <a href="mailto:muzafferozdemir96@gmail.com">muzafferozdemir96@gmail.com</a></p>
+        `
+      },
+      hi: {
+        dir: "ltr",
+        title: "गोपनीयता नीति",
+        terms: "उपयोग की शर्तें",
+        html: `
+          <p><strong>अंतिम अपडेट:</strong> 22 दिसंबर 2026</p>
+          <p><strong>MZF Document Viewer</strong>, <strong>MZF Digital</strong> द्वारा विकसित ऐप है जो आपके डिवाइस पर दस्तावेज़ खोलता और संपादित करता है।</p>
+          <h2>1. आपके दस्तावेज़ और स्थानीय डेटा</h2>
+          <p>आपके दस्तावेज़ केवल आपके डिवाइस पर खोले और संपादित किए जाते हैं; वे डेवलपर के किसी सर्वर पर कभी अपलोड नहीं होते। हाल की फ़ाइलों की सूची और आपकी सेटिंग्स डिवाइस पर सहेजी जाती हैं; Android बैकअप चालू होने पर उनका बैकअप आपके अपने Google खाते में हो सकता है। ऐप हटाकर या उसका डेटा साफ़ करके आप इन्हें मिटा सकते हैं।</p>
+          <h2>2. फ़ाइल एक्सेस अनुमति</h2>
+          <p>आपकी अनुमति मिलने पर ऐप डिवाइस के दस्तावेज़ों की सूची दिखाने और मूल फ़ाइल में आपके बदलाव सहेजने के लिए फ़ाइलों तक पहुँचता है। इस अनुमति के बिना भी आप फ़ाइल पिकर से दस्तावेज़ खोल सकते हैं। आप इसे डिवाइस की सेटिंग्स में कभी भी बंद कर सकते हैं।</p>
+          <h2>3. चित्रों से टेक्स्ट और तालिका पढ़ना</h2>
+          <p>आपके चुने या खींचे गए चित्र Google ML Kit से आपके डिवाइस पर ही प्रोसेस होते हैं। Google Play सेवाएँ आवश्यक मॉडल डाउनलोड कर सकती हैं और Google को डायग्नोस्टिक तथा उपयोग डेटा भेज सकती हैं; आपके चित्र डेवलपर को नहीं भेजे जाते।</p>
+          <h2>4. विज्ञापन और खरीदारी</h2>
+          <p>निःशुल्क संस्करण में <strong>Google AdMob</strong> के विज्ञापन दिखाए जाते हैं। विज्ञापन दिखाने, मापने और दुरुपयोग रोकने के लिए Google विज्ञापन आईडी, IP पता और डिवाइस की जानकारी जैसा डेटा प्रोसेस कर सकता है। जहाँ आवश्यक हो, पहले आपकी सहमति ली जाती है। विवरण: <a href="https://policies.google.com/privacy">Google Privacy</a>. विज्ञापन हटाने की खरीदारी <strong>Google Play Billing</strong> से होती है; ऐप आपके भुगतान विवरण कभी नहीं देखता।</p>
+          <h2>5. संपर्क</h2>
+          <p>संपर्क करें: <a href="mailto:muzafferozdemir96@gmail.com">muzafferozdemir96@gmail.com</a></p>
+        `
+      }
+    };
+
+    function setLang(lang) {
+      const item = translations[lang] || translations.en;
+      document.documentElement.lang = lang;
+      document.body.dir = item.dir;
+      document.getElementById("page-title").textContent = item.title;
+      document.getElementById("policy-body").innerHTML = item.html;
+      const termsLink = document.getElementById("terms-link");
+      termsLink.textContent = item.terms;
+      termsLink.href = `./terms.html?lang=${lang}`;
+      document.querySelectorAll(".lang-switch button").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.lang === lang);
+      });
+    }
+
+    const urlLang = new URLSearchParams(window.location.search).get("lang");
+    setLang(translations[urlLang] ? urlLang : "en");
+  </script>
+</body>
+</html>
